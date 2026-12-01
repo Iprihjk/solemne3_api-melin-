@@ -1,4 +1,4 @@
-name = "solemne3_api-melin-"
+name = "solemne3_api-melin"
 main = "src/entry.py"
 compatibility_date = "2026-11-01"
 compatibility_flags = ["python_workers", "disable_python_external_sdk"]
