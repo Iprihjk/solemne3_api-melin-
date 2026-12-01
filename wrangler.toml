@@ -1,0 +1,14 @@
+name = "solemne3_api-melin-"
+main = "src/entry.py"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["python_workers", "disable_python_external_sdk"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "solemne3-db"
+database_id = "PEGA-AQUI-EL-ID-DE-TU-BASE-D1"
+
+[[ratelimits]]
+name = "LIMITADOR"
+namespace_id = "1001"
+simple = { limit = 25, period = 10 }
